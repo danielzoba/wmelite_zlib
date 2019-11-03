@@ -41,7 +41,7 @@ SHARED_MODE=0
 #LOC = -DASMV
 #LOC = -DDEBUG -g
 
-PREFIX =
+PREFIX = i586-mingw32msvc-
 CC = $(PREFIX)gcc
 CFLAGS = $(LOC) -O3 -Wall
 
