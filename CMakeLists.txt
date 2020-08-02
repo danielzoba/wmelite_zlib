@@ -208,4 +208,7 @@ elseif(BUILD_SHARED_LIBS AND WIN32)
     set_target_properties(zlib PROPERTIES SUFFIX "1.dll")
 endif()
 
+target_include_directories(zlib PUBLIC ${CMAKE_CURRENT_BINARY_DIR}/)
 target_include_directories(zlib PUBLIC ./)
+target_include_directories(zlibstatic PUBLIC ${CMAKE_CURRENT_BINARY_DIR}/)
+target_include_directories(zlibstatic PUBLIC ./)
